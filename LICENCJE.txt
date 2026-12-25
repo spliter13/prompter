@@ -1,0 +1,20 @@
+Prompter sterowany głosem korzysta z tych cudzych prac:
+
+Vosk (rozpoznawanie mowy), Alpha Cephei Inc.
+  Apache License 2.0, https://www.apache.org/licenses/LICENSE-2.0
+  Wersja WebAssembly z pakietu @lichess-org/vosk-browser 0.0.3 (Apache License 2.0).
+  Zmiana: usunięto klasę robotnika z oryginalnego pakietu, dodano własny robotnik.
+
+vosk-model-small-pl-0.22 (polski model mowy), Alpha Cephei Inc.
+  Apache License 2.0
+  Zmiana: ogólny model języka zastąpiono pustym, zostawiono tabelę wyrazów; pliki zapisano jako JSON.
+
+wordfreq (lista częstych polskich słów, engine/slowa.txt), Robyn Speer
+  Creative Commons Attribution-ShareAlike 4.0, https://creativecommons.org/licenses/by-sa/4.0/
+  Zmiana: wybrano 8000 słów znanych modelowi. Lista jest udostępniona na tej samej licencji.
+
+pdf.js 4.10.38 (odczyt PDF), Mozilla Foundation
+  Apache License 2.0
+
+Kroje pisma: Sofia Sans, Sofia Sans Condensed, Atkinson Hyperlegible Next, Lexend, Literata, OpenDyslexic
+  SIL Open Font License 1.1, https://openfontlicense.org

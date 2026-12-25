@@ -1,0 +1,21 @@
+{
+ "model": "vosk-model-small-pl-0.22",
+ "licencja": "Apache-2.0",
+ "packs": [
+  {
+   "file": "akustyka.json",
+   "bytes": 21328967,
+   "sha256": "b5d83e06697866572a6b25a0c27d66bd5c486967fe4db3c957b3bc65054755ce"
+  },
+  {
+   "file": "glos.json",
+   "bytes": 13523224,
+   "sha256": "682d43048a7ab3c30d05cc6a1af03900588f590e51ddabb1f5cf3b502219a81c"
+  },
+  {
+   "file": "wymowa.json",
+   "bytes": 10024863,
+   "sha256": "65994e92aad7434d162fddd9ce900b769c4ce6361c076e5dc285062f49b224f3"
+  }
+ ]
+}
